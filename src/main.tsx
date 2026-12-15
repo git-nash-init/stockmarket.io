@@ -4,6 +4,9 @@ import App from "./App.tsx";
 import "./index.css";
 import { ThemeProvider } from "./components/ThemeProvider";
 import ErrorBoundary from "./components/ErrorBoundary";
+import { startTimeMachineScroll } from "./timeMachineScroll";
+
+startTimeMachineScroll();
 
 ReactDOM.createRoot(document.getElementById("root")!).render(
   <React.StrictMode>
